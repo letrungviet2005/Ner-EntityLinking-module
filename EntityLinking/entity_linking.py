@@ -6,7 +6,6 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # Load model embedding đa ngôn ngữ
 sbert = SentenceTransformer("sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2")
 
-# Load DB mẫu (thuốc)
 with open(os.path.join(BASE_DIR, "drug_db.json"), "r", encoding="utf-8") as f:
     DRUG_DB = json.load(f)
 

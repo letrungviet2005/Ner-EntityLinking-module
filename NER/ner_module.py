@@ -18,7 +18,6 @@ def extract_entities(text: str):
     results = ner_pipeline(text)
     entities = []
 
-    # Kết quả từ NER
     for r in results:
         entities.append({
             "text": r["word"],
